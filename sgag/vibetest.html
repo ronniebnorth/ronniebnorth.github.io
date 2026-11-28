@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibration test</title>
+<style>
+ body{background:#000;color:#ddd;font:18px/1.5 sans-serif;margin:24px}
+ button{display:block;width:100%;font-size:22px;padding:22px;margin:14px 0;border-radius:10px;border:2px solid #8cf;background:#123;color:#fff}
+ #out{white-space:pre-wrap;font-size:15px;color:#bbb;margin-top:18px}
+</style></head><body>
+<h2>Does this phone's browser vibrate?</h2>
+<button onclick="go(200)">Short buzz (0.2 s)</button>
+<button onclick="go(1000)">Long buzz (1 s)</button>
+<button onclick="go([30,90,30])">Heartbeat pattern</button>
+<div id="out"></div>
+<script>
+const out=document.getElementById('out');
+function log(t){out.textContent+=t+"\n";}
+log("vibrate supported: "+("vibrate" in navigator));
+log("browser: "+navigator.userAgent);
+function go(p){
+  let r;
+  try{ r=navigator.vibrate(p); }catch(e){ r="error: "+e; }
+  log("vibrate("+JSON.stringify(p)+") returned "+r);
+}
+</script>
+</body></html>
