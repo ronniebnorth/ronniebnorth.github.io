@@ -192,7 +192,7 @@
 <body>
   <article class="container">
     <header>
-      <div class="byline">Ronnie North · Originally developed circa 2017 · Written up March 2026</div>
+      <div class="byline">Ronnie North · Originally developed circa 2017 · Written up March 2026 · Updated December 2026, written with Claude Code (Claude Opus 5.5)</div>
       <h1>Binary Scale Encoding and Computable Musical Brightness</h1>
       <p class="subtitle">How representing scales as 12-bit integers turns emotional character into a quantity a machine can calculate.</p>
     </header>
@@ -262,7 +262,9 @@
 
     <p>The brightness scores of the seven diatonic modes are 39, 38, 37, 36, 35, 34, 33. Dorian sits at 36 — the median, with three modes brighter and three darker. Its interval pattern (W H W W W H W) is a palindrome: invert it and you get the same scale back. It is the only diatonic mode that is its own mirror.</p>
 
-    <p>This makes Dorian the structural center of diatonic scale space — not Ionian. Ionian's status as the "default" mode is a convention of Western tonal music, reinforced by centuries of pedagogy. But from the perspective of the encoding, Dorian is the neutral point: neither bright nor dark, perfectly symmetric, the balance between the two extremes. Any system that uses the brightness axis as a control surface — moving toward brighter or darker scales based on some input signal — would naturally use Dorian as its origin, not Ionian.</p>
+    <p>This makes Dorian the structural center of diatonic scale space — not Ionian. Ionian's status as the "default" mode is a convention of Western tonal music, reinforced by centuries of pedagogy. But from the perspective of the encoding, Dorian is the neutral point: neither bright nor dark, perfectly symmetric, the balance between the two extremes. Any system that uses the brightness axis as a control surface — moving toward brighter or darker scales based on some input signal — has Dorian as the natural middle of its scale, not Ionian.</p>
+
+    <p>The middle of the scale is not the same thing as home. Dorian is the centre of the brightness arithmetic in every case. Which scale feels comfortable to come back to is learned, and it depends on the music a listener grew up with. Chloe 4 keeps both ideas. Brightness is still measured with Dorian at the centre. A "home tradition" setting chooses where calm settles: Dorian for western listeners, and Bilawal (Ionian's notes, in just intonation) for Indian listeners.</p>
 
     <h2>Why This Matters</h2>
 
@@ -292,6 +294,8 @@
 
     <p>For applications in neurofeedback and adaptive music, this property is significant. Sparse, ambiguous scales do not impose a single emotional reading on the listener. Instead, they create space for the listener's own state to determine what is heard. A system selecting scales in response to brainwave data can use sparsity as a tool — offering open, participatory tonal material when the goal is to let the listener's internal state express itself, and denser, less ambiguous material when the goal is to push the listener toward a specific emotional target.</p>
 
+    <p>Chloe 4 takes the listener's part one step further with "felt brightness." Each move to a new scale is judged by the notes the listener has just heard, with held notes counting most, not by the written scale alone. A change to notes the ear is still holding is felt. A change to notes it hasn't heard lately passes unnoticed. Brightness becomes partly a property of what the listener has heard, not only of the scale.</p>
+
     <h2>Applications</h2>
 
     <p>The practical consequence of having a computable emotional coordinate system for scales is that any system which needs to select or generate tonal material based on a desired emotional quality can now do so through arithmetic rather than through lookup tables or trained models.</p>
@@ -304,7 +308,11 @@
 
     <p>These ideas were developed independently and implemented in the Chloe Scale Explorer, an interactive browser-based application first committed to a public GitHub repository circa 2017. Chloe allows users to browse, listen to, and compare all possible scales in 12-tone equal temperament, organized by their binary encoding and sorted by brightness.</p>
 
-    <p>The application has gone through three major versions. The current version, <a href="https://ronniebnorth.github.io/chloe3/">Chloe 3</a>, includes live audio synthesis, an AI-assisted exploration mode, environmental emotional framing for each mode, and the full 4096-scale enumeration with brightness sorting.</p>
+    <p>The application has gone through four major versions. <a href="https://ronniebnorth.github.io/chloe3/">Chloe 3</a> added live audio synthesis, an AI-assisted exploration mode, environmental emotional framing for each mode, and the full 4096-scale enumeration with brightness sorting.</p>
+
+    <p>The current version, <a href="https://ronniebnorth.github.io/chloe4/">Chloe 4</a>, goes beyond the twelve notes. Scales are stored as 24-bit numbers, one bit per quarter tone. Scales tuned in exact cents, such as Turkish makam, Javanese gamelan and ragas in just intonation, are stored as lists of cents. Brightness is computed the same way, as the sum of each note's distance above the root, now measured in cents. It orders the modes of every family as before. The 12-bit number is still how each 12-note scale is shown, but it is no longer the whole space. A scale tuned in cents has no number to read its notes from, and its modes come from rotating its cents, not its bits.</p>
+
+    <p>The number was never the main working tool. In the author's words: “I did like using the binary code because I can plainly see how it's working, but I didn't actually use that much. I just looked at the shape mostly.” The shape is the polygon a scale draws on Chloe's scale wheel. The binary made the method visible. The arithmetic of positions is what carries over to any tuning.</p>
 
     <p>The earlier versions are also available: <a href="https://ronniebnorth.github.io/chloe/">Chloe 1</a> and <a href="https://ronniebnorth.github.io/chloe2/">Chloe 2</a>.</p>
 
