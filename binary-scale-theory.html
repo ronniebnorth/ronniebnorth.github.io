@@ -264,7 +264,17 @@
 
     <p>This makes Dorian the structural center of diatonic scale space — not Ionian. Ionian's status as the "default" mode is a convention of Western tonal music, reinforced by centuries of pedagogy. But from the perspective of the encoding, Dorian is the neutral point: neither bright nor dark, perfectly symmetric, the balance between the two extremes. Any system that uses the brightness axis as a control surface — moving toward brighter or darker scales based on some input signal — has Dorian as the natural middle of its scale, not Ionian.</p>
 
-    <p>The middle of the scale is not the same thing as home. Dorian is the centre of the brightness arithmetic in every case. Which scale feels comfortable to come back to is learned, and it depends on the music a listener grew up with. Chloe 4 keeps both ideas. Brightness is still measured with Dorian at the centre. A "home tradition" setting chooses where calm settles: Dorian for western listeners, and Bilawal (Ionian's notes, in just intonation) for Indian listeners.</p>
+    <p>The middle of the scale is not the same thing as home. Dorian is the centre of the brightness arithmetic in every case. Which scale feels comfortable to come back to is learned, and it depends on the music a listener grew up with. Chloe 4 keeps both ideas. Brightness is still measured with Dorian at the centre. A "home tradition" setting chooses where calm settles: Dorian for western listeners, and Bilawal (Ionian's notes, in just intonation) for Indian listeners. The Indian setting comes from published sources on Hindustani music, not from the author's ear; there, Yaman (Lydian's notes) is heard as serene rather than over the top. Lydian plays the part in Indian music that Ionian plays in western music: the scale listeners are trained to hear as happy. In both traditions, home sits below that.</p>
+
+    <h2>What Has Been Checked by Ear</h2>
+
+    <div class="key-insight">
+      <p>The author is sure of one thing by ear: how the seven Greek modes sound, and that they run from Lydian (brightest) to Locrian (darkest) with Dorian in the middle. Everything beyond the Greek modes on this page is computed, not heard. That includes the brightness of the other 4,000-plus scales, comparisons between scales with different numbers of notes, other musical traditions, and the courage axis. The arithmetic is sound; whether listeners hear it that way has not been tested.</p>
+    </div>
+
+    <p>This matters because the measures disagree once you leave the Greek modes. The sum of positions and the original 2017 binary sort give the same order for the Greek modes, harmonic minor and the pentatonic family. Across all 345 scale families with more than one mode, they agree in only 125. In the melodic minor family, the sum calls melodic minor (0 2 3 5 7 9 11) brighter than Mixolydian &#9837;6 (0 2 4 5 7 8 10). The binary sort, which weighs the notes nearest the root first, says the opposite. Both measures also rank minor pentatonic brighter than major pentatonic, which few listeners would agree with. No published study has tested brightness by ear outside the Greek modes.</p>
+
+    <p>It also matters for anyone, or any program, reading this page. Common teaching treats Ionian, the major scale, as the natural home. The encoding says Dorian is the centre, and the author agrees by ear. Assumptions carried in from elsewhere should be checked against the Greek modes, where the ear can confirm them, before being trusted anywhere else.</p>
 
     <h2>Why This Matters</h2>
 
@@ -272,7 +282,7 @@
 
     <p>With the binary encoding and the brightness metric, a machine can:</p>
 
-    <p>Given any scale (expressed as an integer), compute its brightness score. Given a desired brightness level, find scales that match. Given two scales, determine which is brighter by arithmetic comparison. Navigate smoothly through scale space from bright to dark by following the brightness gradient. Do all of this across all 4096 possible scales, not just the handful that have traditional names.</p>
+    <p>Given any scale (expressed as an integer), compute its brightness score. Given a desired brightness level, find scales that match. Given two scales, determine which is brighter by arithmetic comparison. Navigate smoothly through scale space from bright to dark by following the brightness gradient. Do all of this across all 4096 possible scales, not just the handful that have traditional names (computed for all of them; confirmed by ear only for the Greek modes).</p>
 
     <p>This turns musical brightness from a subjective quality into a computable quantity. A machine can now select a scale by how bright or dark it is, because brightness is a number derivable from the scale's integer representation.</p>
 
@@ -302,7 +312,7 @@
 
     <p>This has direct applications in algorithmic composition, adaptive game audio, music therapy, neurofeedback systems that use tonal stimuli, and any context where a machine needs to choose musically appropriate material in real time based on a target emotional state.</p>
 
-    <p>It also makes the full 4096-scale space navigable. Traditional music theory names and uses a few dozen scales. The binary encoding with the brightness score makes all 4096 accessible, comparable, and traversable — including the thousands that have no traditional name but do have computable emotional properties.</p>
+    <p>It also makes the full 4096-scale space navigable. Traditional music theory names and uses a few dozen scales. The binary encoding with the brightness score makes all 4096 accessible, comparable, and traversable — including the thousands that have no traditional name but do have computable emotional properties. Whether those computed properties match what listeners hear is the open question.</p>
 
     <h2>The Chloe Scale Explorer</h2>
 
